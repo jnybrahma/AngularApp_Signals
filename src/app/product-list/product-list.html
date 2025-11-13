@@ -1,0 +1,18 @@
+<p>product-list works!</p>
+<ul>
+<li *ngFor="let product of products()">
+     {{product.id}}
+    {{product.name}}
+     {{product.price}}
+
+</li>
+</ul>
+<hr>
+<ul>
+<li *ngFor="let product of filteredProducts()">
+     {{product.id}}
+    {{product.name}}
+     {{product.price}}
+
+</li>
+</ul>
